@@ -5,7 +5,7 @@ Tags: forum, forums, discussion, community, asgaros
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 5.3
-Stable tag: 3.6.1
+Stable tag: 3.6.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -86,6 +86,13 @@ Please report security bugs found in the source code of the Asgaros Forum plugin
 6. Manage general options
 
 == Changelog ==
+= 3.6.2 =
+* Fixed: Broken Access Control in profile post history
+* Fixed: Broken Access Control in recent posts widget
+* Fixed: Broken Access Control in recent topics widget
+* Fixed: Prevent generation of og:image-tage when a topic is not accessible
+* Changed: Revised post history view in profile to show more text
+* Performance improvements and code optimizations
 = 3.6.1 =
 * Fixed: Broken Access Control in RSS feed
 * Fixed: Broken images and URLs after saving texts
